@@ -1,8 +1,6 @@
 # 3D Electrostatic Simulation of a High-Voltage Dielectric Insulator
 
 **High Voltage Engineering Project**  
-**Department of Electrical Engineering, IIT Kanpur**  
-**Course:** High Voltage Engineering (EE698S)
 
 ---
 
